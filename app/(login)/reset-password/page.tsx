@@ -69,6 +69,10 @@ function resetMessage(isDe: boolean, code: string) {
         : 'This reset link has expired. Please request a new one.';
     case 'invalid-request':
       return isDe ? 'Ungültige Anfrage' : 'Invalid request.';
+    case 'email-not-sent':
+      return isDe
+        ? 'Der Link konnte nicht gesendet werden. Bitte versuchen Sie es später erneut.'
+        : 'The reset link could not be sent. Please try again later.';
     case 'server-error':
       return isDe
         ? 'Fehler beim Zurücksetzen des Passworts. Bitte versuchen Sie es erneut.'

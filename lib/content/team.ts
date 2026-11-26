@@ -62,7 +62,7 @@ export const teamMembers: TeamMember[] = [
     degree: 'M.A. Soziale Arbeit',
     role: 'Teilprojektleitung von Teilprojekt 2 „Ment2Power" (Mentoringprogramm)',
     org: 'Stiftung SPI',
-    bio: 'hatte Soziale Arbeit studiert, im Masterstudium mit dem Forschungsschwerpunkt Kulturelle Bildung, ist seit mehreren Jahren in der Mädchen*arbeit tätig, sowohl durch das vorherige Leiten von MÄDEA, Mädchen*zentrum für Empowerment und Feminismus in Berlin, als auch durch die ehrenamtliche Vorstandsarbeit in der Bundesarbeitsgemeinschaft Mädchen*politik. Befindet sich aktuell in Ausbildung zur systemischen Beratung. Beschäftigt sich mit den Themen: Mädchen*arbeit und Mädchen*politik, Empowerment, Rassismus, Feminismus, Intersektionalität, Queereness, diverse Beziehungsformen. Positioniert als Schwarze Person, Queer, Arbeiterinnenkind.',
+    bio: 'Celiana Kiefer (-/sie) hat ein Masterstudium in Sozialer Arbeit mit dem Forschungsschwerpunkt Kulturelle Bildung abgeschlossen und ist seit mehreren Jahren in der Mädchen*arbeit und -politik tätig. Vor Building Bridges war Celiana die Leitung von MÄDEA (Mädchen*zentrum für Empowerment und Feminismus in Berlin, Stiftung SPI) und ist aktiv in der Bundesarbeitsgemeinschaft Mädchen*politik. Aktuell befindet Celiana sich in Ausbildung zur systemischen Beratung. Ihre Themen sind Mädchen*arbeit und -politik, Empowerment, Rassismus, Feminismus, Intersektionalität, Queerness und diverse Beziehungsformen. Celiana positioniert sich als Schwarze light-skinned Person, queer und Klassenreisende.',
     address: 'Building Bridges c/o MÄDEA, Grüntaler Straße 21, 13357 Berlin',
     email: 'celiana.kiefer@lvs.stiftung-spi.de',
     image: '/Team/CelianaKiefer.png',

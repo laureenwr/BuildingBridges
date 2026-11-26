@@ -485,10 +485,11 @@ export async function resetPassword(formData: FormData) {
   try {
     if (!token && email) {
       // Step 1: Request password reset - Generate and store token
+      const normalizedEmail = email.trim().toLowerCase();
       const existingUser = await db
         .select()
         .from(users)
-        .where(eq(users.email, email))
+        .where(eq(users.email, normalizedEmail))
         .limit(1);
 
       // Always return the same message for security (don't reveal if email exists)
@@ -506,7 +507,7 @@ export async function resetPassword(formData: FormData) {
 
       // Store the token in verification_tokens table
       await db.insert(verificationTokens).values({
-        identifier: email,
+        identifier: normalizedEmail,
         token: resetToken,
         expires: expiresAt,
       });
@@ -514,7 +515,7 @@ export async function resetPassword(formData: FormData) {
       const resetUrl = `${getPasswordResetBaseUrl()}/reset-password?token=${encodeURIComponent(resetToken)}`;
 
       try {
-        await sendPasswordResetEmail({ to: email, resetUrl });
+        await sendPasswordResetEmail({ to: normalizedEmail, resetUrl });
       } catch (error) {
         await db
           .delete(verificationTokens)
@@ -545,6 +546,10 @@ export async function resetPassword(formData: FormData) {
         };
 
         console.error(`Password reset email could not be sent. SMTP diagnostic: ${JSON.stringify(safeMailError)}`);
+        return {
+          error: 'email-not-sent',
+          success: '',
+        };
       }
 
       return {
